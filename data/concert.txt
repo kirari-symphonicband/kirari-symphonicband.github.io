@@ -17,13 +17,13 @@
 
 [CONCERT]
 
-year=2026
-date=11/28(土)
-label=INTERACTION CONCERT
-title=ふれあいコンサート
+year=2027
+date=2/14(土)
+label=ASAMINAMI CONCERT
+title=安佐南プラスフェスティバル
 
 [DETAIL]
-会場=広島市立安佐中学校体育館
+会場=安佐南区民文化センター
 開場=未定
 開演=未定
 入場料=無料
