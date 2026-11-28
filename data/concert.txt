@@ -18,9 +18,9 @@
 [CONCERT]
 
 year=2027
-date=2/14(土)
+date=2/14(日)
 label=ASAMINAMI CONCERT
-title=安佐南プラスフェスティバル
+title=安佐南ブラスフェスティバル
 
 [DETAIL]
 会場=安佐南区民文化センター
